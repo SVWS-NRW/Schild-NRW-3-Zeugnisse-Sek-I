@@ -1,6 +1,7 @@
 ## Version 1.0.3 (Noch nicht veröffentlicht)
 ### Lernstandsbericht und Inklusionszeugnis
 + Im Zeugniskopf wurde je nach Einstellung nur der Vorname abgebildet, nun korrigiert.
++ AUE kann nun auch im Lernstandsbericht und Inklusionszeugnis ausgegeben werden, sofern ein AUE-Eintrag vorhanden ist.
 
 ## Version 1.0.2
 ### Alle Schulformen Sek 1, Versetzungs- und Überweisungszeugnis
